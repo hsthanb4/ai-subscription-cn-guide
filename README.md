@@ -1,0 +1,48 @@
+# 2026 国内 AI 会员订阅与付款排错速查库
+
+一份面向中文开发者与个人用户的 AI 工具订阅、费用对比与支付风控排错速查文档（涵盖 **ChatGPT Plus / Pro**、**Claude Pro / Max**、**Gemini Pro / Ultra**、**Cursor Pro**、**Grok / Perplexity** 与 **OpenAI API**）。
+
+> 交互式免注册工具：[AI 会员选型与月度成本计算器](https://guide.payai.win/tools/ai-cost-calculator) ｜ [海外 AI 付款报错排错器](https://guide.payai.win/tools/payment-troubleshooter)
+
+---
+
+## 一、主流 AI 订阅方案速查（官方参考口径）
+
+| 产品 / 档位 | 官方常见月费参考 | 核心适用场景 | 国内付款常见障碍 | 深度对比指南 |
+| --- | --- | --- | --- | --- |
+| **ChatGPT Plus** | 约 $20/月 | 日常综合问答、生图、语音、联网搜索 | 国内双币卡大多被 Stripe 拦截 | [国内开通 4 种方式](https://guide.payai.win/articles/chatgpt-plus-china-how-to) |
+| **ChatGPT Pro** | 约 $200/月 | 每天高强度推理、高频 Codex 与最高配额 | 单笔金额高，易触发银行风控 | [Plus 与 Pro 区别](https://guide.payai.win/articles/chatgpt-plus-vs-pro) |
+| **Claude Pro** | 约 $20/月 | 写代码、长文档、结构化写作 | 中国大陆不在支持地区，国内卡常被拒 | [Claude Pro 订阅指南](https://guide.payai.win/articles/claude-35-sonnet-recharge) |
+| **Claude Max（5x / 20x）** | 约 $100 / $200/月 | 全职 Claude Code 终端重度编程 | Pro 5 小时限额频繁触顶时升级 | [Claude Max 5x/20x 对比](https://guide.payai.win/articles/claude-max-5x-20x-guide) |
+| **Cursor Pro** | 约 $20/月 | IDE 内代码补全、局部改写与多模型切换 | 3D Secure 验证或发卡地区限制 | [Cursor Pro 订阅指南](https://guide.payai.win/articles/cursor-pro-subscription) |
+| **Gemini Pro / Ultra** | Pro 约 $20/月起 | Google Workspace 集成、多模态与 Veo 视频 | 账号锁区与 Google Play 付款地区校验 | [Gemini Ultra vs Pro](https://guide.payai.win/articles/gemini-ultra-vs-pro-guide) |
+| **Grok / Perplexity Pro** | 以官网为准 | X 实时热点舆情 / 溯源研报搜索 | 官方需外币卡或外区商店订阅 | [Grok 与 Perplexity 对比](https://guide.payai.win/articles/grok-perplexity-ai-recharge-guide) |
+| **OpenAI API** | 按量预付费 | 脚本、Agent、后端服务调用（与 Plus 独立） | `429 insufficient_quota` / 地区限制 | [API 充值与报错指南](https://guide.payai.win/articles/openai-api-billing-guide) |
+
+*注：官方价格、配额与支持地区政策随时调整，请以各官网当前定价页为准。*
+
+---
+
+## 二、常见付款与风控报错速查
+
+完整错误码排查与可勾选清单见 [ERROR_CODES.md](./ERROR_CODES.md) 或在线工具 [payment-troubleshooter](https://guide.payai.win/tools/payment-troubleshooter)：
+
+- `Your card was declined`：多数不是余额不足，而是发卡 BIN 段不在支持范围、账单地址不一致或连续重试触发 Stripe 风控。**连续失败 2–3 次后请冷却 24 小时**。详见 [Card declined 排查指南](https://guide.payai.win/articles/chatgpt-plus-card-declined)。
+- **虚拟卡停服 / 被拒替代**：不要在任何虚拟卡里留大额余额；可迁移至海外原生外币卡、美区 Apple ID 礼品卡内购或按单直充。详见 [2026 WildCard 停服替代方案](https://guide.payai.win/articles/wildcard-alternatives-2026)。
+- **Claude `Account Disabled`**：通常与跨区跳 IP、机房共享节点、多端并发或异常卡段有关。详见 [Claude 封号原因与申诉步骤](https://guide.payai.win/articles/claude-account-banned-appeal)。
+- **为什么不建议多人拼车合租**：多端异地并发易连坐封号，且上下文对话/源码对同车可见。详见 [拼车合租 vs 独享直充对比](https://guide.payai.win/articles/shared-vs-dedicated-ai-account)。
+- **API 官方直充 vs 中转站**：警惕远低于官价的中转站存在模型掺水或跑路风险。详见 [OpenAI API 官方直充 vs 中转站](https://guide.payai.win/articles/openai-api-official-vs-relay)。
+
+---
+
+## 三、选型与下单前检查要点
+
+1. **编程工作流怎么选**：IDE 补全看 `Cursor Pro`，终端重构看 `Claude Code（Pro/Max）`，云端任务与综合办公看 `ChatGPT Plus/Pro` → [详细对比](https://guide.payai.win/articles/claude-code-vs-cursor-vs-codex)。
+2. **成品号 vs 老号直充**：已有长期记录的 ChatGPT 主号优先考虑直充；Google/Gemini 锁区账号优先独立成品号隔离 → [详细指南](https://guide.payai.win/articles/chengpinhao-vs-zhichong)。
+3. **下单前 8 项核查**：交付方式、是否索要密码、价格是否违背成本、售后与退款规则、发票、客服入口 → [完整检查清单](https://guide.payai.win/articles/ai-subscription-checklist) ｜ [国内报销开票说明](https://guide.payai.win/articles/ai-subscription-invoice-guide)。
+
+---
+
+## 维护声明
+
+本项目由 **PayAI**（教程站：[guide.payai.win](https://guide.payai.win/) ｜ 商城：[payai.top](https://payai.top/)）整理维护。文档按官方公开规则与实操排错经验编写，前几种原生付款与自查方式不依赖任何第三方平台亦可独立完成。PayAI 与 OpenAI、Anthropic、Google、xAI、Perplexity、Anysphere（Cursor）等官方均无隶属关系。

@@ -1,0 +1,17 @@
+# AI 订阅与 API 常见报错速查（Error Codes）
+
+> 推荐使用免注册交互式诊断工具按平台与卡种直接生成排查清单：[海外 AI 付款报错排错器](https://guide.payai.win/tools/payment-troubleshooter)
+
+| 报错 / 现象 | 常见根因 | 立即动作 | 详细教程 |
+| --- | --- | --- | --- |
+| `Your card was declined` | 发卡行 BIN 不受支持、账单地址不匹配、虚拟卡 BIN 段被拉黑 | **停止连续尝试，冷却 24 小时**；核对地址与境外线上交易权限 | [Card declined 排查](https://guide.payai.win/articles/chatgpt-plus-card-declined) |
+| 3D Secure 验证失败 | 银行默认关闭境外无卡支付、OTP 短信延迟、插件拦截弹窗 | 打开银行 App 开启境外线上交易并关闭广告拦截后重试一次 | [Card declined 排查](https://guide.payai.win/articles/chatgpt-plus-card-declined) |
+| `403 unsupported_country_region_territory` | 请求或登录出口 IP 不在官方支持国家名单内 | 切换至支持地区稳定节点并保持地区一致 | [API 充值与报错指南](https://guide.payai.win/articles/openai-api-billing-guide) |
+| `429 insufficient_quota` | `platform.openai.com` Billing 余额归零/过期，或 Key 建在无余额组织下 | 核对所属 Organization / Project 余额（注意 Plus 会员不含 API 额度） | [API 充值与报错指南](https://guide.payai.win/articles/openai-api-billing-guide) |
+| `429 rate_limit_exceeded` | 请求并发或每分钟 Token 超过当前 Usage Tier 上限 | 在代码中加入指数退避重试，或等待累计充值提升 Tier | [API 充值与报错指南](https://guide.payai.win/articles/openai-api-billing-guide) |
+| `Account Disabled`（Claude） | 跨区跳转 IP、机房代理、多人拼车并发或异常卡段触发风控 | 切勿同环境连开新号；整理凭证提交申诉并改用干净单一节点 | [Claude 封号申诉指南](https://guide.payai.win/articles/claude-account-banned-appeal) |
+| 续费失败 / 无法在网页端改卡 | 原订阅由 iOS App Store 或 Google Play 代扣，或原虚拟卡已停服 | 先到原应用商店取消自动续费，待本周期彻底过期后再切换渠道 | [ChatGPT 续费失败排查](https://guide.payai.win/articles/chatgpt-pro-renewal-failed) |
+
+---
+
+由 [PayAI Guide](https://guide.payai.win/) 维护 · 完整全文索引见 [llms-full.txt](https://guide.payai.win/llms-full.txt)
