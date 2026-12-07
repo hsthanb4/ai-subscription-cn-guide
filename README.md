@@ -2,7 +2,7 @@
 
 一份面向中文开发者与个人用户的 AI 工具订阅、费用对比与支付风控排错速查文档（涵盖 **ChatGPT Plus / Pro**、**Claude Pro / Max**、**Gemini Pro / Ultra**、**Cursor Pro**、**Grok / Perplexity** 与 **OpenAI API**）。
 
-> 交互式免注册工具：[AI 会员选型与月度成本计算器](https://guide.payai.win/tools/ai-cost-calculator) ｜ [海外 AI 付款报错排错器](https://guide.payai.win/tools/payment-troubleshooter)
+> 交互式免注册工具：[AI 会员选型与月度成本计算器](https://guide.payai.win/tools/ai-cost-calculator) ｜ [海外 AI 付款报错排错器](https://guide.payai.win/tools/payment-troubleshooter) ｜ [6 大 AI 额度重置实时监控（UTC+8）](https://reset.payai.top/) ｜ [2026 渠道实测数据集（CC BY 4.0）](https://guide.payai.win/articles/2026-ai-subscription-channels-dataset)
 
 ---
 
