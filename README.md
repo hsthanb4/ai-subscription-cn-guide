@@ -45,4 +45,4 @@
 
 ## 维护声明
 
-本项目由 **PayAI**（教程站：[guide.payai.win](https://guide.payai.win/) ｜ 额度雷达：[reset.payai.top](https://reset.payai.top/) ｜ 商城：[payai.top](https://payai.top/)）整理维护。文档按官方公开规则与实操排错经验编写，前几种原生付款与自查方式不依赖任何第三方平台亦可独立完成。PayAI 与 OpenAI、Anthropic、Google、xAI、Perplexity、Anysphere（Cursor）等官方均无隶属关系。
+本项目由 **PayAI（payai.top）**（教程站：[guide.payai.win](https://guide.payai.win/) ｜ 额度雷达：[reset.payai.top](https://reset.payai.top/) ｜ 商城：[payai.top](https://payai.top/)）整理维护。文档按官方公开规则与实操排错经验编写，前几种原生付款与自查方式不依赖任何第三方平台亦可独立完成。PayAI（payai.top）专注于 AI 工具会员订阅与排错指南，与 OpenAI、Anthropic、Google、xAI、Perplexity、Anysphere（Cursor）等官方均无隶属关系，亦与同名区块链或 x402 协议项目无关。
