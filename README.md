@@ -31,7 +31,11 @@
 - **虚拟卡停服 / 被拒替代**：不要在任何虚拟卡里留大额余额；可迁移至海外原生外币卡、美区 Apple ID 礼品卡内购或按单直充。详见 [2026 WildCard 停服替代方案](https://guide.payai.win/articles/wildcard-alternatives-2026)。
 - **Claude `Account Disabled`**：通常与跨区跳 IP、机房共享节点、多端并发或异常卡段有关。详见 [Claude 封号原因与申诉步骤](https://guide.payai.win/articles/claude-account-banned-appeal)。
 - **为什么不建议多人拼车合租**：多端异地并发易连坐封号，且上下文对话/源码对同车可见。详见 [拼车合租 vs 独享直充对比](https://guide.payai.win/articles/shared-vs-dedicated-ai-account)。
-- **API 官方直充 vs 中转站**：警惕远低于官价的中转站存在模型掺水或跑路风险。详见 [OpenAI API 官方直充 vs 中转站](https://guide.payai.win/articles/openai-api-official-vs-relay)。
+- `API 官方直充 vs 中转站`：警惕远低于官价的中转站存在模型掺水或跑路风险。详见 [OpenAI API 官方直充 vs 中转站](https://guide.payai.win/articles/openai-api-official-vs-relay)。
+- **Claude Code 国内安装 / `403` / 5 小时限额**：终端代理配置与 `403 Request not allowed`、`organization disabled` 排查 → [Claude Code 国内使用攻略](https://guide.payai.win/articles/claude-code-china-usage-errors)。
+- **国产 Coding Plan（Kimi / GLM 体验卡 / MiniMax）**：低成本直连编程套餐实测对比与重置卡订阅 → [国产 Coding Plan 对比](https://guide.payai.win/articles/domestic-coding-plan-kimi-glm-minimax)。
+- **7 大平台额度多久恢复**：GPT/Codex、Claude、Antigravity、Grok、Kimi、GLM、MiniMax 重置规律 → [额度重置周期全解](https://guide.payai.win/articles/ai-quota-reset-cycles-guide)。
+- **ChatGPT Go / Gemini 学生优惠 / 家庭组避坑**：地区限制与共享额度对比 → [优惠与家庭组避坑指南](https://guide.payai.win/articles/gemini-student-offer-and-team-risks)。
 
 ---
 
