@@ -34,6 +34,8 @@
 - `API 官方直充 vs 中转站`：警惕远低于官价的中转站存在模型掺水或跑路风险。详见 [OpenAI API 官方直充 vs 中转站](https://guide.payai.win/articles/openai-api-official-vs-relay)。
 - **Claude Code 国内安装 / `403` / 5 小时限额**：终端代理配置与 `403 Request not allowed`、`organization disabled` 排查 → [Claude Code 国内使用攻略](https://guide.payai.win/articles/claude-code-china-usage-errors)。
 - **国产 Coding Plan（Kimi / GLM 体验卡 / MiniMax）**：低成本直连编程套餐实测对比与重置卡订阅 → [国产 Coding Plan 对比](https://guide.payai.win/articles/domestic-coding-plan-kimi-glm-minimax)。
+- **WorkBuddy 与豆包免费额度、付费档位及接 DeepSeek API**：国产桌面 Agent 省钱实战 → [WorkBuddy 与豆包教程](https://guide.payai.win/articles/workbuddy-doubao-domestic-agent-guide)。
+- **2026 AI 科研 Skill 开源仓库精选**：`academic-research-skills`、`scientific-agent-skills`、`AI-Research-SKILLs`、`claude-scholar`、`paper-search-mcp` 对比与安装命令 → [AI 科研 Skill 开源实战](https://guide.payai.win/articles/ai-research-skills-open-source-guide)。
 - **7 大平台额度多久恢复**：GPT/Codex、Claude、Antigravity、Grok、Kimi、GLM、MiniMax 重置规律 → [额度重置周期全解](https://guide.payai.win/articles/ai-quota-reset-cycles-guide)。
 - **ChatGPT Go / Gemini 学生优惠 / 家庭组避坑**：地区限制与共享额度对比 → [优惠与家庭组避坑指南](https://guide.payai.win/articles/gemini-student-offer-and-team-risks)。
 
