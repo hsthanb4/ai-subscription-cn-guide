@@ -10,6 +10,9 @@
 | `429 insufficient_quota` | `platform.openai.com` Billing 余额归零/过期，或 Key 建在无余额组织下 | 核对所属 Organization / Project 余额（注意 Plus 会员不含 API 额度） | [API 充值与报错指南](https://guide.payai.win/articles/openai-api-billing-guide) |
 | `429 rate_limit_exceeded` | 请求并发或每分钟 Token 超过当前 Usage Tier 上限 | 在代码中加入指数退避重试，或等待累计充值提升 Tier | [API 充值与报错指南](https://guide.payai.win/articles/openai-api-billing-guide) |
 | `Account Disabled`（Claude） | 跨区跳转 IP、机房代理、多人拼车并发或异常卡段触发风控 | 切勿同环境连开新号；整理凭证提交申诉并改用干净单一节点 | [Claude 封号申诉指南](https://guide.payai.win/articles/claude-account-banned-appeal) |
+| `API Error: 400 This organization has been disabled`（Claude Code） | 终端残留旧组织的 `ANTHROPIC_API_KEY`，优先于订阅登录生效；或组织本身被停用 | `echo $ANTHROPIC_API_KEY`，有值就 `unset` 并删除 `~/.zshrc` 中的配置，再 `/logout` → `/login`；网页端也提示停用时再申诉 | [Claude Code 报错速查](https://guide.payai.win/articles/claude-code-china-usage-errors) |
+| `API Error: 529 overloaded_error`（Claude Code） | Anthropic 服务端临时过载，与账号、代理和额度无关 | 等 1–5 分钟重试，先看官方状态页；不要频繁切节点或反复登录 | [Claude Code 报错速查](https://guide.payai.win/articles/claude-code-china-usage-errors) |
+| `Not logged in · Please run /login`（Claude Code） | 本地没有凭证、OAuth 令牌过期，或授权回调没回到终端 | 在终端执行 `/login`；回调卡住时先确认终端已走代理 | [Claude Code 国内使用攻略](https://guide.payai.win/articles/claude-code-china-usage-errors) |
 | 续费失败 / 无法在网页端改卡 | 原订阅由 iOS App Store 或 Google Play 代扣，或原虚拟卡已停服 | 先到原应用商店取消自动续费，待本周期彻底过期后再切换渠道 | [ChatGPT 续费失败排查](https://guide.payai.win/articles/chatgpt-pro-renewal-failed) |
 
 ---
