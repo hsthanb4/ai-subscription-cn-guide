@@ -14,7 +14,9 @@
 | `API Error: 529 overloaded_error`（Claude Code） | Anthropic 服务端临时过载，与账号、代理和额度无关 | 等 1–5 分钟重试，先看官方状态页；不要频繁切节点或反复登录 | [Claude Code 报错速查](https://guide.payai.win/articles/claude-code-china-usage-errors) |
 | `Not logged in · Please run /login`（Claude Code） | 本地没有凭证、OAuth 令牌过期，或授权回调没回到终端 | 在终端执行 `/login`；回调卡住时先确认终端已走代理 | [Claude Code 国内使用攻略](https://guide.payai.win/articles/claude-code-china-usage-errors) |
 | 续费失败 / 无法在网页端改卡 | 原订阅由 iOS App Store 或 Google Play 代扣，或原虚拟卡已停服 | 先到原应用商店取消自动续费，待本周期彻底过期后再切换渠道 | [ChatGPT 续费失败排查](https://guide.payai.win/articles/chatgpt-pro-renewal-failed) |
+| Google Play 锁区 / 无法享受 Gemini 优惠 | `payments.google.com` 历史国家资料不一致，且 Google Play 每 12 个月仅允许换区一次 | 切勿强行给常用主 Gmail 改区或乱加陌生家庭组，优先使用独立谷歌账号隔离 | [Gemini 锁区与家庭组避坑](https://guide.payai.win/articles/gemini-student-offer-and-team-risks) |
+| Google Antigravity 403 / 频繁弹扫码验证 | 授权设备指纹、地区 IP 波动或新号权重不足触发谷歌风控 | 固定常规浏览器 Profile 与单一支持地区节点，避免首登 3–7 天内频繁修改安全资料 | [Antigravity 扫码与风控排查](https://guide.payai.win/articles/google-antigravity-gemini-verification-guide) |
 
 ---
 
-由 [PayAI Guide](https://guide.payai.win/) 维护 · 完整全文索引见 [llms-full.txt](https://guide.payai.win/llms-full.txt)
+*最后同步核对：2026-12-24（UTC+8）* · 由 [PayAI Guide](https://guide.payai.win/) 维护 · 完整全文索引见 [llms-full.txt](https://guide.payai.win/llms-full.txt)

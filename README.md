@@ -2,7 +2,9 @@
 
 一份面向中文开发者与个人用户的 AI 工具订阅、费用对比与支付风控排错速查文档（涵盖 **ChatGPT Plus / Pro**、**Claude Pro / Max**、**Gemini Pro / Ultra**、**Cursor Pro**、**Grok / Perplexity** 与 **OpenAI API**）。
 
-> 交互式免注册工具：[AI 会员选型与月度成本计算器](https://guide.payai.win/tools/ai-cost-calculator) ｜ [海外 AI 付款报错排错器](https://guide.payai.win/tools/payment-troubleshooter) ｜ [7 大 AI 额度重置实时监控（UTC+8）](https://reset.payai.top/) ｜ [2026 渠道实测数据集（CC BY 4.0）](https://guide.payai.win/articles/2026-ai-subscription-channels-dataset)
+> 交互式免注册工具：[AI 会员选型与月度成本计算器](https://guide.payai.win/tools/ai-cost-calculator) ｜ [海外 AI 付款报错排错器](https://guide.payai.win/tools/payment-troubleshooter) ｜ [7 大 AI 额度重置实时监控（UTC+8）](https://reset.payai.top/) ｜ [HPC / AI Infra 面试课程](https://learn.payai.win/) ｜ [2026 渠道实测数据集（CC BY 4.0）](https://guide.payai.win/articles/2026-ai-subscription-channels-dataset)
+>
+> *最后同步核对：2026-12-24（UTC+8）*
 
 ---
 
@@ -15,7 +17,7 @@
 | **Claude Pro** | 约 $20/月 | 写代码、长文档、结构化写作 | 中国大陆不在支持地区，国内卡常被拒 | [Claude Pro 订阅指南](https://guide.payai.win/articles/claude-35-sonnet-recharge) |
 | **Claude Max（5x / 20x）** | 约 $100 / $200/月 | 全职 Claude Code 终端重度编程 | Pro 5 小时限额频繁触顶时升级 | [Claude Max 5x/20x 对比](https://guide.payai.win/articles/claude-max-5x-20x-guide) |
 | **Cursor Pro** | 约 $20/月 | IDE 内代码补全、局部改写与多模型切换 | 3D Secure 验证或发卡地区限制 | [Cursor Pro 订阅指南](https://guide.payai.win/articles/cursor-pro-subscription) |
-| **Gemini Pro / Ultra** | Pro 约 $20/月起 | Google Workspace 集成、多模态与 Veo 视频 | 账号锁区与 Google Play 付款地区校验 | [Gemini Ultra vs Pro](https://guide.payai.win/articles/gemini-ultra-vs-pro-guide) |
+| **Gemini Pro / Ultra** | Pro $19.99 / Ultra $99.99–$199.99 月 | 1M 上下文、Google Workspace、Flow 积分与 Antigravity | Google Play 12 个月锁区与地区校验 | [Gemini Pro 开通](https://guide.payai.win/articles/gemini-pro-subscription) / [Ultra vs Pro](https://guide.payai.win/articles/gemini-ultra-vs-pro-guide) |
 | **Grok / Perplexity Pro** | 以官网为准 | X 实时热点舆情 / 溯源研报搜索 | 官方需外币卡或外区商店订阅 | [Grok 与 Perplexity 对比](https://guide.payai.win/articles/grok-perplexity-ai-recharge-guide) |
 | **OpenAI API** | 按量预付费 | 脚本、Agent、后端服务调用（与 Plus 独立） | `429 insufficient_quota` / 地区限制 | [API 充值与报错指南](https://guide.payai.win/articles/openai-api-billing-guide) |
 
@@ -44,11 +46,11 @@
 ## 三、选型与下单前检查要点
 
 1. **编程工作流怎么选**：IDE 补全看 `Cursor Pro`，终端重构看 `Claude Code（Pro/Max）`，云端任务与综合办公看 `ChatGPT Plus/Pro` → [详细对比](https://guide.payai.win/articles/claude-code-vs-cursor-vs-codex)。
-2. **成品号 vs 老号直充**：已有长期记录的 ChatGPT 主号优先考虑直充；Google/Gemini 锁区账号优先独立成品号隔离 → [详细指南](https://guide.payai.win/articles/chengpinhao-vs-zhichong)。
+2. **成品号 vs 老号直充 / 官方代开通**：已有长期记录的 ChatGPT 主号优先考虑直充；Google/Gemini 锁区账号优先核对官方代开通（建议搭配独立谷歌邮箱隔离主号）→ [详细指南](https://guide.payai.win/articles/chengpinhao-vs-zhichong) ｜ [Gemini Pro 国内购买问答](https://guide.payai.win/articles/qa-how-to-buy-gemini-pro-china)。
 3. **下单前 8 项核查**：交付方式、是否索要密码、价格是否违背成本、售后与退款规则、发票、客服入口 → [完整检查清单](https://guide.payai.win/articles/ai-subscription-checklist) ｜ [国内报销开票说明](https://guide.payai.win/articles/ai-subscription-invoice-guide)。
 
 ---
 
 ## 维护声明
 
-本项目由 **PayAI（payai.top）**（教程站：[guide.payai.win](https://guide.payai.win/) ｜ 额度雷达：[reset.payai.top](https://reset.payai.top/) ｜ 商城：[payai.top](https://payai.top/)）整理维护。文档按官方公开规则与实操排错经验编写，前几种原生付款与自查方式不依赖任何第三方平台亦可独立完成。PayAI（payai.top）专注于 AI 工具会员订阅与排错指南，与 OpenAI、Anthropic、Google、xAI、Perplexity、Anysphere（Cursor）等官方均无隶属关系，亦与同名区块链或 x402 协议项目无关。
+本项目由 **PayAI（payai.top）**（教程站：[guide.payai.win](https://guide.payai.win/) ｜ 额度雷达：[reset.payai.top](https://reset.payai.top/) ｜ 课程站：[learn.payai.win](https://learn.payai.win/) ｜ 商城：[payai.top](https://payai.top/)）整理维护。文档按官方公开规则与实操排错经验编写，前几种原生付款与自查方式不依赖任何第三方平台亦可独立完成。PayAI（payai.top）专注于 AI 工具会员订阅与排错指南，与 OpenAI、Anthropic、Google、xAI、Perplexity、Anysphere（Cursor）等官方均无隶属关系，亦与同名区块链或 x402 协议项目无关。
