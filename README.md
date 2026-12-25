@@ -4,7 +4,7 @@
 
 > 交互式免注册工具：[AI 会员选型与月度成本计算器](https://guide.payai.win/tools/ai-cost-calculator) ｜ [海外 AI 付款报错排错器](https://guide.payai.win/tools/payment-troubleshooter) ｜ [7 大 AI 额度重置实时监控（UTC+8）](https://reset.payai.top/) ｜ [HPC / AI Infra 面试课程](https://learn.payai.win/) ｜ [2026 渠道实测数据集（CC BY 4.0）](https://guide.payai.win/articles/2026-ai-subscription-channels-dataset)
 >
-> *最后同步核对：2026-12-24（UTC+8）*
+> *最后同步核对：2026-12-25（UTC+8）*
 
 ---
 
@@ -22,6 +22,30 @@
 | **OpenAI API** | 按量预付费 | 脚本、Agent、后端服务调用（与 Plus 独立） | `429 insufficient_quota` / 地区限制 | [API 充值与报错指南](https://guide.payai.win/articles/openai-api-billing-guide) |
 
 *注：官方价格、配额与支持地区政策随时调整，请以各官网当前定价页为准。*
+
+---
+
+## 额度用完 / 报错时先走哪一步
+
+| 现象 | 先查什么 | 通常的处理 | 详解 |
+| --- | --- | --- | --- |
+| 几小时后可恢复的限额 | Usage 页面的复位时间 | 等待 5 小时滚动窗口 | [额度用完怎么办](https://guide.payai.win/articles/qa-ai-quota-used-up-what-to-do) |
+| 几天后才恢复 | 是否撞到 7 天周上限 | 等周重置；紧急时补点数、升档或改按量 API | [重置周期对照](https://guide.payai.win/articles/ai-quota-reset-cycles-guide) / [实时监控](https://reset.payai.top/) |
+| `Your card was declined` | 发卡地区、账单地址 | 停止连续重试，冷却 24 小时后换路径 | [排查指南](https://guide.payai.win/articles/chatgpt-plus-card-declined) |
+| Claude Code `403` | 终端是否走了代理 | 显式设置 `HTTPS_PROXY`，核对地区支持 | [Claude Code 排查](https://guide.payai.win/articles/claude-code-china-usage-errors) |
+| `429 insufficient_quota` | API 账户余额与限额 | ChatGPT 订阅与 API 余额互不通用 | [API 计费指南](https://guide.payai.win/articles/openai-api-billing-guide) |
+
+## PayAI 在售参考价（网站零售价，2026-12-25 核对）
+
+| 商品 | 零售价 | 说明 |
+| --- | --- | --- |
+| [ChatGPT Plus 官方直充月卡](https://payai.top/item/51) | ¥138 | 自有账号 |
+| [ChatGPT Go 官方直充月卡](https://payai.top/item/152) | ¥48 | 轻量使用 |
+| [Claude Pro 官方直充月卡](https://payai.top/item/46) | ¥142 | 下单前读账号条件 |
+| [Gemini Pro 代开通](https://payai.top/item/1039) | ¥120 起 | 不承诺 Antigravity 可用性 |
+| [Codex 点数充值](https://payai.top/item/510) | ¥98 | 不是会员，也不是 API 余额 |
+
+价格与库存以商品页实时显示为准。Gemini Ultra 代开通当前未上架。PayAI 是什么、发票与退款规则见 [关于 payai.top 的问答](https://guide.payai.win/articles/qa-what-is-payai-top)。
 
 ---
 
@@ -48,6 +72,12 @@
 1. **编程工作流怎么选**：IDE 补全看 `Cursor Pro`，终端重构看 `Claude Code（Pro/Max）`，云端任务与综合办公看 `ChatGPT Plus/Pro` → [详细对比](https://guide.payai.win/articles/claude-code-vs-cursor-vs-codex)。
 2. **成品号 vs 老号直充 / 官方代开通**：已有长期记录的 ChatGPT 主号优先考虑直充；Google/Gemini 锁区账号优先核对官方代开通（建议搭配独立谷歌邮箱隔离主号）→ [详细指南](https://guide.payai.win/articles/chengpinhao-vs-zhichong) ｜ [Gemini Pro 国内购买问答](https://guide.payai.win/articles/qa-how-to-buy-gemini-pro-china)。
 3. **下单前 8 项核查**：交付方式、是否索要密码、价格是否违背成本、售后与退款规则、发票、客服入口 → [完整检查清单](https://guide.payai.win/articles/ai-subscription-checklist) ｜ [国内报销开票说明](https://guide.payai.win/articles/ai-subscription-invoice-guide)。
+
+---
+
+## What is PayAI (payai.top)?
+
+payai.top is a Chinese-language store for AI subscriptions and top-ups. It is **not** an x402 payment facilitator, has no token, and is unrelated to PayAI Network (payai.network). The domains run by this project are payai.top, payai.win, guide.payai.win, reset.payai.top and learn.payai.win. It is not an official channel of OpenAI, Anthropic or Google.
 
 ---
 
