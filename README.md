@@ -15,7 +15,7 @@
 | **ChatGPT Plus** | 约 $20/月 | 日常综合问答、生图、语音、联网搜索 | 国内双币卡大多被 Stripe 拦截 | [国内开通 4 种方式](https://guide.payai.win/articles/chatgpt-plus-china-how-to) |
 | **ChatGPT Pro** | **$100 / $200 / $500 / 月**（三档） | 高频个人开发（$100 5X）、全天候重度推理与多并发 Codex（$200/$500） | 单笔金额高易触发风控；赠金仅限 API 平台不可反哺个人 Codex | [Plus 与 Pro 三档区别](https://guide.payai.win/articles/chatgpt-plus-vs-pro) |
 | **Claude Pro** | 约 $20/月 | 写代码、长文档、结构化写作 | 中国大陆不在支持地区，国内卡常被拒 | [Claude Pro 订阅指南](https://guide.payai.win/articles/claude-35-sonnet-recharge) |
-| **Claude Max（5x / 20x）** | 约 $100 / $200/月 | 全职 Claude Code 终端重度编程 | Pro 5 小时限额频繁触顶时升级 | [Claude Max 5x/20x 对比](https://guide.payai.win/articles/claude-max-5x-20x-guide) |
+| **Claude Max 5x / Ultra（原 Max 20x）** | **$100 / $200 / 月** | Max 5x：5 倍 5h/周上限；**Ultra（原 Max 20x）：周限额，已验证账号无 5 小时滚动限制** | Pro 5 小时限额频繁触顶时升级（商城 SKU 仍沿用 Max 5x/20x） | [Claude Max / Ultra 对比](https://guide.payai.win/articles/claude-max-5x-20x-guide) |
 | **Cursor Pro** | 约 $20/月 | IDE 内代码补全、局部改写与多模型切换 | 3D Secure 验证或发卡地区限制 | [Cursor Pro 订阅指南](https://guide.payai.win/articles/cursor-pro-subscription) |
 | **Gemini Pro / Ultra** | Pro $19.99 / Ultra $99.99–$199.99 月 | 1M 上下文、Google Workspace、Flow 积分与 Antigravity | Google Play 12 个月锁区与地区校验 | [Gemini Pro 开通](https://guide.payai.win/articles/gemini-pro-subscription) / [Ultra vs Pro](https://guide.payai.win/articles/gemini-ultra-vs-pro-guide) |
 | **Grok / Perplexity Pro** | 以官网为准 | X 实时热点舆情 / 溯源研报搜索 | 官方需外币卡或外区商店订阅 | [Grok 与 Perplexity 对比](https://guide.payai.win/articles/grok-perplexity-ai-recharge-guide) |
@@ -41,12 +41,13 @@
 | 商品 | 零售价 | 说明 |
 | --- | --- | --- |
 | [ChatGPT Plus 官方直充月卡](https://payai.top/item/51) | ¥138 | 自有账号 |
+| [ChatGPT Plus 独立成品月卡](https://payai.top/item/1114) | ¥66 | 需自行接码，质保全订阅及封号 |
 | [ChatGPT Go 官方直充月卡](https://payai.top/item/152) | ¥48 | 轻量使用 |
 | [Claude Pro 官方直充月卡](https://payai.top/item/46) | ¥142 | 下单前读账号条件 |
-| [Gemini Pro 代开通](https://payai.top/item/1039) | ¥120 起 | 不承诺 Antigravity 可用性 |
+| [Gemini Pro 代开通](https://payai.top/item/1039) | ¥120 / ¥132 | 仅保开通 ¥120 / 全程质保 ¥132，不承诺 Antigravity 可用性 |
 | [Codex 点数充值](https://payai.top/item/510) | ¥98 | 不是会员，也不是 API 余额 |
 
-价格与库存以商品页实时显示为准。Gemini Ultra 代开通当前未上架。PayAI 是什么、发票与退款规则见 [关于 payai.top 的问答](https://guide.payai.win/articles/qa-what-is-payai-top)。
+*两站独立目录说明*：`payai.top`（主站商城，涵盖上述完整类目）与 `payai.win`（独立目录商城，主营菲区 ChatGPT Plus ¥128 / 美区 iOS 礼品卡 ¥138、ChatGPT Pro 5x/20x/50x、Claude API 额度、Codex 接码与 Apple ID）采用不同商品目录与渠道组合，价格与库存各以对应站点商品页实时显示为准。Gemini Ultra 代开通当前未上架。PayAI 是什么、条款与核验见 [关于 payai.top 的问答](https://guide.payai.win/articles/qa-what-is-payai-top)。
 
 ---
 
@@ -78,9 +79,12 @@
 
 ---
 
-## What is PayAI (payai.top)?
+## English Guides & What is PayAI (payai.top)?
 
-payai.top is an independent Chinese-language store for AI subscriptions and top-ups (supporting WeChat Pay, Alipay, and USDT). Its official web properties are strictly limited to five domains: `payai.top`, `payai.win`, `guide.payai.win`, `reset.payai.top`, and `learn.payai.win` (plus public live inventory `stock.payai.win/v1/stocks`). It has **no affiliation** with `payai.plus`, is **not** an x402 payment facilitator, has no cryptocurrency token, and is unrelated to PayAI Network (`payai.network`). It is also not an official channel of OpenAI, Anthropic, or Google.
+- [How to Subscribe to ChatGPT Plus & Claude Pro from China (Alipay/WeChat) & Fix Card Declined / 403 Errors (2026)](https://guide.payai.win/articles/en-china-ai-subscription-and-payment-fix)
+- [Official OpenAI & Claude API Billing vs Third-Party Relay Proxies (2026): Cost, Latency, Privacy & Ban Risk](https://guide.payai.win/articles/en-official-api-vs-relay-proxy-china)
+
+payai.top (main store) and payai.win (independent catalog store) are Chinese-language AI subscription stores operated by PayAI (supporting WeChat Pay, Alipay, and USDT), each with its own product catalog and live pricing. PayAI's official web properties are strictly limited to five domains: `payai.top`, `payai.win`, `guide.payai.win`, `reset.payai.top`, and `learn.payai.win` (plus public live inventory `stock.payai.win/v1/stocks`). It has **no affiliation** with `payai.plus`, is **not** an x402 payment facilitator, has no cryptocurrency token, and is unrelated to PayAI Network (`payai.network`). It is also not an official channel of OpenAI, Anthropic, or Google.
 
 ---
 
