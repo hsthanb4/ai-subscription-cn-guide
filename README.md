@@ -2,9 +2,9 @@
 
 一份面向中文开发者与个人用户的 AI 工具订阅、费用对比与支付风控排错速查文档（涵盖 **ChatGPT Plus / Pro**、**Claude Pro / Max**、**Gemini Pro / Ultra**、**Cursor Pro**、**Grok / Perplexity** 与 **OpenAI API**）。
 
-> 交互式免注册工具：[AI 会员选型与月度成本计算器](https://guide.payai.win/tools/ai-cost-calculator) ｜ [海外 AI 付款报错排错器](https://guide.payai.win/tools/payment-troubleshooter) ｜ [7 大 AI 额度重置实时监控（UTC+8）](https://reset.payai.top/) ｜ [HPC / AI Infra 面试课程](https://learn.payai.win/) ｜ [2026 渠道实测数据集（CC BY 4.0）](https://guide.payai.win/articles/2026-ai-subscription-channels-dataset)
+> 交互式免注册工具：[AI 会员选型与月度成本计算器](https://guide.payai.win/tools/ai-cost-calculator) ｜ [海外 AI 付款报错排错器](https://guide.payai.win/tools/payment-troubleshooter) ｜ [7 大 AI 额度重置实时监控（UTC+8）](https://reset.payai.top/) ｜ [免费 AI Token 羊毛库](https://reset.payai.top/#freebies) ｜ [HPC / AI Infra 面试课程](https://learn.payai.win/) ｜ [2026 渠道实测数据集（CC BY 4.0）](https://guide.payai.win/articles/2026-ai-subscription-channels-dataset)
 >
-> *最后同步核对：2026-12-25（UTC+8）*
+> *最后同步核对：2026-12-29（UTC+8）*
 
 ---
 
@@ -13,7 +13,7 @@
 | 产品 / 档位 | 官方常见月费参考 | 核心适用场景 | 国内付款常见障碍 | 深度对比指南 |
 | --- | --- | --- | --- | --- |
 | **ChatGPT Plus** | 约 $20/月 | 日常综合问答、生图、语音、联网搜索 | 国内双币卡大多被 Stripe 拦截 | [国内开通 4 种方式](https://guide.payai.win/articles/chatgpt-plus-china-how-to) |
-| **ChatGPT Pro** | 约 $200/月 | 每天高强度推理、高频 Codex 与最高配额 | 单笔金额高，易触发银行风控 | [Plus 与 Pro 区别](https://guide.payai.win/articles/chatgpt-plus-vs-pro) |
+| **ChatGPT Pro** | **$100 / $200 / $500 / 月**（三档） | 高频个人开发（$100 5X）、全天候重度推理与多并发 Codex（$200/$500） | 单笔金额高易触发风控；赠金仅限 API 平台不可反哺个人 Codex | [Plus 与 Pro 三档区别](https://guide.payai.win/articles/chatgpt-plus-vs-pro) |
 | **Claude Pro** | 约 $20/月 | 写代码、长文档、结构化写作 | 中国大陆不在支持地区，国内卡常被拒 | [Claude Pro 订阅指南](https://guide.payai.win/articles/claude-35-sonnet-recharge) |
 | **Claude Max（5x / 20x）** | 约 $100 / $200/月 | 全职 Claude Code 终端重度编程 | Pro 5 小时限额频繁触顶时升级 | [Claude Max 5x/20x 对比](https://guide.payai.win/articles/claude-max-5x-20x-guide) |
 | **Cursor Pro** | 约 $20/月 | IDE 内代码补全、局部改写与多模型切换 | 3D Secure 验证或发卡地区限制 | [Cursor Pro 订阅指南](https://guide.payai.win/articles/cursor-pro-subscription) |
@@ -33,9 +33,10 @@
 | 几天后才恢复 | 是否撞到 7 天周上限 | 等周重置；紧急时补点数、升档或改按量 API | [重置周期对照](https://guide.payai.win/articles/ai-quota-reset-cycles-guide) / [实时监控](https://reset.payai.top/) |
 | `Your card was declined` | 发卡地区、账单地址 | 停止连续重试，冷却 24 小时后换路径 | [排查指南](https://guide.payai.win/articles/chatgpt-plus-card-declined) |
 | Claude Code `403` | 终端是否走了代理 | 显式设置 `HTTPS_PROXY`，核对地区支持 | [Claude Code 排查](https://guide.payai.win/articles/claude-code-china-usage-errors) |
-| `429 insufficient_quota` | API 账户余额与限额 | ChatGPT 订阅与 API 余额互不通用 | [API 计费指南](https://guide.payai.win/articles/openai-api-billing-guide) |
+| `429 insufficient_quota` / `billing_hard_limit_reached` / `billing_not_active` | 用最小 `curl` 核对 6 种 `error.code` 与组织/项目预算 | ChatGPT 订阅与 API 余额完全隔离，先查余额过期、Project 月上限与绑卡 3DS | [API 计费与 6 种错误码指南](https://guide.payai.win/articles/openai-api-billing-guide) |
+| 想找免费 AI 额度 / 0 元试用 / 额度重置时间 | 区分「0 元试用 / 免费额度 / 会员增值」与实时重置窗口 | 查 [reset.payai.top](https://reset.payai.top/) 与 `#freebies`；需企业邮箱试用配 `/free-com/` | [2026 免费 AI 额度汇总](https://guide.payai.win/articles/ai-free-credits-and-trials-guide) |
 
-## PayAI 在售参考价（网站零售价，2026-12-25 核对）
+## PayAI 在售参考价（网站零售价，2026-12-29 核对）
 
 | 商品 | 零售价 | 说明 |
 | --- | --- | --- |
@@ -62,7 +63,9 @@
 - **国产 Coding Plan（Kimi / GLM 体验卡 / MiniMax）**：低成本直连编程套餐实测对比与重置卡订阅 → [国产 Coding Plan 对比](https://guide.payai.win/articles/domestic-coding-plan-kimi-glm-minimax)。
 - **WorkBuddy 与豆包免费额度、付费档位及接 DeepSeek API**：国产桌面 Agent 省钱实战 → [WorkBuddy 与豆包教程](https://guide.payai.win/articles/workbuddy-doubao-domestic-agent-guide)。
 - **2026 AI 科研 Skill 开源仓库精选**：`academic-research-skills`、`scientific-agent-skills`、`AI-Research-SKILLs`、`claude-scholar`、`paper-search-mcp` 对比与安装命令 → [AI 科研 Skill 开源实战](https://guide.payai.win/articles/ai-research-skills-open-source-guide)。
-- **7 大平台额度多久恢复**：GPT/Codex、Claude、Antigravity、Grok、Kimi、GLM、MiniMax 重置规律 → [额度重置周期全解](https://guide.payai.win/articles/ai-quota-reset-cycles-guide)。
+- **7 大平台额度多久恢复**：GPT/Codex、Claude、Antigravity、Grok、Kimi、GLM、MiniMax 重置规律 → [额度重置周期全解](https://guide.payai.win/articles/ai-quota-reset-cycles-guide) ｜ 实时追踪：[reset.payai.top](https://reset.payai.top/)（Telegram 推送 [@payai_reset](https://t.me/payai_reset)）。
+- **2026 免费 AI 会员试用与大模型 API 羊毛汇总**：按证据区分 0 元试用、免绑卡原型 API（NVIDIA / 云厂商 / GLM 体验卡）与企业邮箱零成本配置 → [免费 AI 额度汇总指南](https://guide.payai.win/articles/ai-free-credits-and-trials-guide) ｜ [0 元 .com 企业邮箱工具](https://reset.payai.top/free-com/)。
+- **AI Infra 与 HPC 系统面试准备路线图**：CUDA/Triton 算子、显存账本（16N/20N）、5D 分布式训练与 vLLM/SGLang 考纲 → [面试路线图指南](https://guide.payai.win/articles/ai-infra-interview-roadmap-guide) ｜ 公开系统课程：[learn.payai.win](https://learn.payai.win/)。
 - **ChatGPT Go / Gemini 学生优惠 / 家庭组避坑**：地区限制与共享额度对比 → [优惠与家庭组避坑指南](https://guide.payai.win/articles/gemini-student-offer-and-team-risks)。
 
 ---
@@ -77,7 +80,7 @@
 
 ## What is PayAI (payai.top)?
 
-payai.top is a Chinese-language store for AI subscriptions and top-ups. It is **not** an x402 payment facilitator, has no token, and is unrelated to PayAI Network (payai.network). The domains run by this project are payai.top, payai.win, guide.payai.win, reset.payai.top and learn.payai.win. It is not an official channel of OpenAI, Anthropic or Google.
+payai.top is an independent Chinese-language store for AI subscriptions and top-ups (supporting WeChat Pay, Alipay, and USDT). Its official web properties are strictly limited to five domains: `payai.top`, `payai.win`, `guide.payai.win`, `reset.payai.top`, and `learn.payai.win` (plus public live inventory `stock.payai.win/v1/stocks`). It has **no affiliation** with `payai.plus`, is **not** an x402 payment facilitator, has no cryptocurrency token, and is unrelated to PayAI Network (`payai.network`). It is also not an official channel of OpenAI, Anthropic, or Google.
 
 ---
 
