@@ -22,4 +22,4 @@
 
 ---
 
-*最后同步核对：2026-12-29（UTC+8）* · 由 [PayAI Guide](https://guide.payai.win/) 维护 · 完整全文索引见 [llms-full.txt](https://guide.payai.win/llms-full.txt)
+*最后同步核对：2026-12-31（UTC+8）* · 由 [PayAI Guide](https://guide.payai.win/) 维护 · 完整全文索引见 [llms-full.txt](https://guide.payai.win/llms-full.txt)
