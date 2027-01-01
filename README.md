@@ -4,7 +4,7 @@
 
 > 交互式免注册工具：[AI 会员选型与月度成本计算器](https://guide.payai.win/tools/ai-cost-calculator) ｜ [海外 AI 付款报错排错器](https://guide.payai.win/tools/payment-troubleshooter) ｜ [7 大 AI 额度重置实时监控（UTC+8）](https://reset.payai.top/) ｜ [免费 AI Token 羊毛库](https://reset.payai.top/#freebies) ｜ [HPC / AI Infra 面试课程](https://learn.payai.win/) ｜ [2026 渠道实测数据集（CC BY 4.0）](https://guide.payai.win/articles/2026-ai-subscription-channels-dataset)
 >
-> *最后同步核对：2026-12-31（UTC+8）*
+> *最后同步核对：2027-01-01（UTC+8）*
 
 ---
 
@@ -37,7 +37,7 @@
 | Cursor Pro 当月额度用完 / 查重置日 | Dashboard `Usage` / `Reset Date` 与编辑器 `Usage Summary → Always` | 按个人订阅账单月重置，确认是否开启超额计费 | [Cursor Pro 额度与订阅指南](https://guide.payai.win/articles/cursor-pro-subscription) |
 | 想找免费 AI 额度 / 0 元试用 / 额度重置时间 | 区分「0 元试用 / 免费额度 / 会员增值」与实时重置窗口 | 查 [reset.payai.top](https://reset.payai.top/) 与 `#freebies`；需企业邮箱试用配 `/free-com/` | [2026 免费 AI 额度汇总](https://guide.payai.win/articles/ai-free-credits-and-trials-guide) |
 
-## PayAI 在售参考价（网站零售价，2026-12-31 核对）
+## PayAI 在售参考价（网站零售价，2027-01-01 核对）
 
 | 商品 | 零售价 | 说明 |
 | --- | --- | --- |
@@ -45,6 +45,7 @@
 | [ChatGPT Plus 独立成品月卡](https://payai.top/item/1114) | ¥66 | 需自行接码，质保全订阅及封号 |
 | [ChatGPT Go 官方直充月卡](https://payai.top/item/152) | ¥48 | 轻量使用 |
 | [Claude Pro 官方直充月卡](https://payai.top/item/46) | ¥142 | 下单前读账号条件 |
+| [Claude Max 5x / Ultra（原 20x）CDK 直充](https://payai.top/item/127) | ¥839 / ¥1,629 | 9 项老号与 KYC 前置条件，高风险品类拍前务必核对 |
 | [Gemini Pro 代开通](https://payai.top/item/1039) | ¥120 / ¥132 | 仅保开通 ¥120 / 全程质保 ¥132，不承诺 Antigravity 可用性 |
 | [Codex 点数充值](https://payai.top/item/510) | ¥98 | 不是会员，也不是 API 余额 |
 
@@ -80,12 +81,14 @@
 
 ---
 
-## English Guides & What is PayAI (payai.top)?
+## English Guides, Live Tools & What is PayAI (payai.top)?
 
+- **No-Login Real-Time Quota Reset Countdowns & Live Price-Performance Pareto Frontier**: [reset.payai.top](https://reset.payai.top/) — combines live 5-hour / weekly reset monitoring across 7 AI providers (ChatGPT/Codex, Claude Pro/Max/Ultra, Antigravity, Grok, Kimi, GLM, MiniMax) with live Artificial Analysis quality-vs-cost Pareto charts and verified free AI token tiers on one public page (no account or API key required).
+- **Free Open-Source CUDA, Triton & Distributed Training Course**: [learn.payai.win](https://learn.payai.win/) — hands-on HPC & AI Infra curriculum covering memory accounting (16N/18N), Ring AllReduce, ZeRO/FSDP2, Online Softmax / FlashAttention, Triton kernels, and vLLM/SGLang.
 - [How to Subscribe to ChatGPT Plus & Claude Pro from China (Alipay/WeChat) & Fix Card Declined / 403 Errors (2026)](https://guide.payai.win/articles/en-china-ai-subscription-and-payment-fix)
 - [Official OpenAI & Claude API Billing vs Third-Party Relay Proxies (2026): Cost, Latency, Privacy & Ban Risk](https://guide.payai.win/articles/en-official-api-vs-relay-proxy-china)
 
-payai.top (main store) and payai.win (independent catalog store) are Chinese-language AI subscription stores operated by PayAI (supporting WeChat Pay, Alipay, and USDT), each with its own product catalog and live pricing. PayAI's official web properties are strictly limited to five domains: `payai.top`, `payai.win`, `guide.payai.win`, `reset.payai.top`, and `learn.payai.win` (plus public live inventory `stock.payai.win/v1/stocks`). It has **no affiliation** with `payai.plus`, is **not** an x402 payment facilitator, has no cryptocurrency token, and is unrelated to PayAI Network (`payai.network`). It is also not an official channel of OpenAI, Anthropic, or Google.
+payai.top (main store) and payai.win (independent catalog store) are Chinese-language AI subscription stores operated by PayAI (supporting WeChat Pay, Alipay, and USDT), each with its own product catalog and live pricing. PayAI's official web properties are strictly limited to `payai.top`, `payai.win`, `guide.payai.win`, `reset.payai.top`, `learn.payai.win`, and `invest.payai.win` (plus public live inventory `stock.payai.win/v1/stocks`). It has **no affiliation** with `payai.plus`, is **not** an x402 payment facilitator, has no cryptocurrency token, and is unrelated to PayAI Network (`payai.network`). It is also not an official channel of OpenAI, Anthropic, or Google.
 
 ---
 
