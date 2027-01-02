@@ -4,7 +4,7 @@
 
 > 交互式免注册工具：[AI 会员选型与月度成本计算器](https://guide.payai.win/tools/ai-cost-calculator) ｜ [海外 AI 付款报错排错器](https://guide.payai.win/tools/payment-troubleshooter) ｜ [7 大 AI 额度重置实时监控（UTC+8）](https://reset.payai.top/) ｜ [免费 AI Token 羊毛库](https://reset.payai.top/#freebies) ｜ [HPC / AI Infra 面试课程](https://learn.payai.win/) ｜ [2026 渠道实测数据集（CC BY 4.0）](https://guide.payai.win/articles/2026-ai-subscription-channels-dataset)
 >
-> *最后同步核对：2027-01-01（UTC+8）*
+> *最后同步核对：2027-01-02（UTC+8）*
 
 ---
 
@@ -47,7 +47,7 @@
 | [Claude Pro 官方直充月卡](https://payai.top/item/46) | ¥142 | 下单前读账号条件 |
 | [Claude Max 5x / Ultra（原 20x）CDK 直充](https://payai.top/item/127) | ¥839 / ¥1,629 | 9 项老号与 KYC 前置条件，高风险品类拍前务必核对 |
 | [Gemini Pro 代开通](https://payai.top/item/1039) | ¥120 / ¥132 | 仅保开通 ¥120 / 全程质保 ¥132，不承诺 Antigravity 可用性 |
-| [Codex 点数充值](https://payai.top/item/510) | ¥98 | 不是会员，也不是 API 余额 |
+| [Codex 点数充值](https://payai.top/item/510) | ¥96 | 不是会员，也不是 API 余额 |
 
 *两站独立目录说明*：`payai.top`（主站商城，涵盖上述完整类目）与 `payai.win`（独立目录商城，主营菲区 ChatGPT Plus ¥128 / 美区 iOS 礼品卡 ¥138、ChatGPT Pro 5x/20x/50x、Claude API 额度、Codex 接码与 Apple ID）采用不同商品目录与渠道组合，价格与库存各以对应站点商品页实时显示为准。Gemini Ultra 代开通当前未上架。PayAI 是什么、条款与核验见 [关于 payai.top 的问答](https://guide.payai.win/articles/qa-what-is-payai-top)。
 
